@@ -1,0 +1,54 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+
+# ── Virtual environments ──
+venv/
+.venv/
+env/
+ENV/
+
+# ── ML artefacts (regenerated on deploy) ──
+saved_models/
+plots/
+*.pkl
+*.h5
+*.pt
+*.npy
+
+# ── Generated reports / outputs ──
+test_*_report.pdf
+output/
+outputs/
+
+# ── Editor / OS ──
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Env / secrets ──
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ── Big binaries / data ──
+*.exe
+*.zip
+*.tar.gz
+*.csv
+!sample*.csv
+
+# ── Misc ──
+*.log
+.coverage
+htmlcov/
+.pytest_cache/
